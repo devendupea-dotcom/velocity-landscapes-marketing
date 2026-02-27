@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0A0E0E"/>
+  <rect x="56" y="56" width="1088" height="788" rx="24" fill="#11231A" stroke="#406B55" stroke-width="3"/>
+  <path d="M96 672L332 500L542 588L780 420L1004 610L1116 530V820H96V672Z" fill="#B9924A" fill-opacity="0.52"/>
+  <path d="M112 718H1088" stroke="#F2E7CF" stroke-opacity="0.84" stroke-width="8"/>
+  <text x="120" y="172" fill="#F4EBD9" font-family="Arial, sans-serif" font-size="64" font-weight="700">After</text>
+  <text x="120" y="240" fill="#D6C29A" font-family="Arial, sans-serif" font-size="34">Engineered drainage and premium hardscape</text>
+</svg>

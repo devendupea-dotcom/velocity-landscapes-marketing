@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" fill="none">
+  <rect width="1600" height="1200" fill="#F4F1EA"/>
+  <rect x="64" y="64" width="1472" height="1072" rx="24" fill="#EFE8DA" stroke="#D9CEB7" stroke-width="4"/>
+  <path d="M128 900L420 620L640 770L960 460L1290 780L1472 600V1088H128V900Z" fill="#1F3D2B" fill-opacity="0.82"/>
+  <circle cx="1240" cy="300" r="92" fill="#B9924A" fill-opacity="0.42"/>
+  <rect x="186" y="178" width="1228" height="180" rx="14" fill="#ffffff" fill-opacity="0.72"/>
+  <text x="220" y="248" fill="#1F3D2B" font-family="Arial, sans-serif" font-size="48" font-weight="700">Velocity Landscapes</text>
+  <text x="220" y="308" fill="#1F3D2B" font-family="Arial, sans-serif" font-size="34">Project Photo Placeholder</text>
+  <text x="220" y="1018" fill="#F4F1EA" font-family="Arial, sans-serif" font-size="30">Replace with your real before/after images</text>
+</svg>

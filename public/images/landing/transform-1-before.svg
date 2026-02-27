@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0B1010"/>
+  <rect x="56" y="56" width="1088" height="788" rx="24" fill="#1A2322" stroke="#3E4F4A" stroke-width="3"/>
+  <path d="M100 670L300 520L530 610L750 460L980 620L1120 550V820H100V670Z" fill="#37433F"/>
+  <text x="120" y="172" fill="#EDE8DB" font-family="Arial, sans-serif" font-size="64" font-weight="700">Before</text>
+  <text x="120" y="240" fill="#AAB4AE" font-family="Arial, sans-serif" font-size="34">Uneven grading and fragmented layout</text>
+</svg>

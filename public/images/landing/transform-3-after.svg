@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0A0E0E"/>
+  <rect x="56" y="56" width="1088" height="788" rx="24" fill="#17201F" stroke="#567567" stroke-width="3"/>
+  <rect x="120" y="514" width="240" height="268" fill="#B9924A" fill-opacity="0.48"/>
+  <rect x="400" y="468" width="240" height="314" fill="#8DA290"/>
+  <rect x="680" y="560" width="240" height="222" fill="#6A806F"/>
+  <rect x="120" y="490" width="800" height="16" fill="#F0E3C7" fill-opacity="0.85"/>
+  <text x="120" y="172" fill="#F3EAD7" font-family="Arial, sans-serif" font-size="64" font-weight="700">After</text>
+  <text x="120" y="240" fill="#CDB782" font-family="Arial, sans-serif" font-size="34">Reinforced wall alignment and clean finish</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" fill="none">
+  <rect width="1800" height="1200" fill="#090D0D"/>
+  <defs>
+    <linearGradient id="gold" x1="180" y1="80" x2="1600" y2="1060" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9924A" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#B9924A" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="forest" x1="290" y1="116" x2="1380" y2="1010" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#183727"/>
+      <stop offset="1" stop-color="#0D1A14"/>
+    </linearGradient>
+  </defs>
+  <rect x="70" y="64" width="1660" height="1070" rx="28" fill="url(#forest)" stroke="#2C3E35" stroke-width="3"/>
+  <path d="M120 840L430 560L610 700L900 440L1240 760L1460 610L1680 810V1080H120V840Z" fill="url(#gold)"/>
+  <circle cx="1380" cy="320" r="120" fill="#B9924A" fill-opacity="0.24"/>
+  <rect x="190" y="140" width="1020" height="210" rx="18" fill="#101716" stroke="#355243"/>
+  <text x="230" y="222" fill="#F5F1E8" font-family="Arial, sans-serif" font-size="60" font-weight="700">Velocity Landscapes</text>
+  <text x="230" y="290" fill="#CBB283" font-family="Arial, sans-serif" font-size="40">Transformation Showcase</text>
+  <text x="230" y="1036" fill="#E6DEC7" font-family="Arial, sans-serif" font-size="36">Luxury outdoor design and build - Tacoma + Pierce County</text>
+</svg>

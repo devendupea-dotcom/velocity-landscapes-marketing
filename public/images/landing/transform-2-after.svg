@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0A0D0E"/>
+  <rect x="56" y="56" width="1088" height="788" rx="24" fill="#182220" stroke="#5B6C65" stroke-width="3"/>
+  <rect x="110" y="560" width="980" height="180" rx="10" fill="#B9924A" fill-opacity="0.46"/>
+  <path d="M110 560L380 430L660 508L920 390L1090 470V560H110Z" fill="#6B7E74"/>
+  <text x="120" y="172" fill="#F2E9D5" font-family="Arial, sans-serif" font-size="64" font-weight="700">After</text>
+  <text x="120" y="240" fill="#CEB987" font-family="Arial, sans-serif" font-size="34">Structured paver system with defined edges</text>
+</svg>

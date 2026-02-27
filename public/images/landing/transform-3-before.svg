@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0C1111"/>
+  <rect x="56" y="56" width="1088" height="788" rx="24" fill="#202727" stroke="#424D4C" stroke-width="3"/>
+  <rect x="120" y="514" width="240" height="268" fill="#2F3938"/>
+  <rect x="400" y="468" width="240" height="314" fill="#384241"/>
+  <rect x="680" y="560" width="240" height="222" fill="#2A3433"/>
+  <text x="120" y="172" fill="#EFE8DA" font-family="Arial, sans-serif" font-size="64" font-weight="700">Before</text>
+  <text x="120" y="240" fill="#ABB4AF" font-family="Arial, sans-serif" font-size="34">Unstable slope pressure at rear boundary</text>
+</svg>
