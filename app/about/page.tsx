@@ -7,7 +7,7 @@ import { siteConfig } from "@/src/siteConfig";
 export const metadata = pageMetadata({
   title: "About Cesar and Velocity Landscapes",
   description:
-    "Meet Cesar, owner of Velocity Landscapes, and learn how the team delivers premium landscape construction and maintenance across Tacoma and Pierce County.",
+    "Meet Cesar Velazquez, owner of Velocity Landscapes, with 10+ years of union trade experience and owner-led landscape construction across Tacoma and Pierce County.",
   path: "/about",
 });
 
@@ -16,54 +16,76 @@ export default function AboutPage() {
     <>
       <SiteHeader />
       <main>
-        <section className="section-pad service-hero">
-          <div className="container two-col-grid">
-            <article className="card">
-              <p className="eyebrow">About Cesar</p>
-              <h1>Owner-led landscape construction with architectural discipline.</h1>
-              <p className="lede">
-                Velocity Landscapes is led by Cesar, a Tacoma contractor focused on quality execution, transparent pricing,
-                and durable build standards.
+        <section className="section-pad about-story-hero">
+          <div className="container about-story-shell">
+            <p className="eyebrow">About Velocity</p>
+            <h1>Cesar Velazquez leads every project with trade-level discipline.</h1>
+            <p className="about-story-lede">
+              After more than 10 years in union trade work, Cesar started Velocity Landscapes to deliver clean, reliable
+              landscape construction for Tacoma and Pierce County properties.
+            </p>
+            <div className="about-story-copy">
+              <p>
+                Velocity was built to keep quality high and communication direct. Cesar stays involved from consultation
+                through final walkthrough, so clients always know who is responsible for the work on site.
               </p>
-            </article>
-            <article className="card">
-              <p className="eyebrow">Company Values</p>
-              <div className="faq-stack">
-                <div className="faq-item">
-                  <h3 className="t-card-title">Precision First</h3>
-                  <p>We prioritize grade control, drainage behavior, and finish alignment before cosmetic details.</p>
-                </div>
-                <div className="faq-item">
-                  <h3 className="t-card-title">Direct Communication</h3>
-                  <p>Clients get clear pricing and scheduling updates throughout each project stage.</p>
-                </div>
-                <div className="faq-item">
-                  <h3 className="t-card-title">Built for Tacoma Conditions</h3>
-                  <p>Material and installation decisions are made for Pierce County weather cycles and long-term performance.</p>
-                </div>
-              </div>
-            </article>
+              <p>
+                The standard is simple: do clean work, build it right, and treat people the right way. For larger projects,
+                experienced crew support is brought in while execution stays owner-supervised.
+              </p>
+            </div>
+            <ul className="about-story-points">
+              <li>10+ years in union trade work</li>
+              <li>Owner-led construction from start to finish</li>
+              <li>Clean, durable workmanship with clear communication</li>
+            </ul>
+            <div className="section-actions">
+              <Link href="/projects" className="btn btn-ghost">
+                View Projects
+              </Link>
+              <Link href="/contact" className="btn btn-primary">
+                Schedule a Consultation
+              </Link>
+            </div>
           </div>
         </section>
 
         <section className="section-pad section-alt">
-          <div className="container reading-column">
-            <p>
-              We do not operate as a discount volume crew. Velocity is built for clients who want their exterior project
-              handled as a long-term investment, from excavation and structural prep to final finish and maintenance planning.
-            </p>
-            <p>
-              Our core service area includes {siteConfig.serviceAreas.join(", ")}, and we support residential and commercial
-              properties with retaining walls, paver systems, lawn restoration, and recurring landscape programs.
-            </p>
-          </div>
-          <div className="container section-actions">
-            <Link href="/projects" className="btn btn-ghost">
-              View Projects
-            </Link>
-            <Link href="/contact" className="btn btn-primary">
-              Request Consultation
-            </Link>
+          <div className="container about-approach-grid">
+            <article>
+              <p className="eyebrow">How We Work</p>
+              <h2>Built to code. Built to last.</h2>
+              <p className="lede">
+                Every build is planned around long-term performance, clean jobsite standards, and straightforward execution.
+              </p>
+              <p className="t-muted">
+                Service area includes {siteConfig.serviceAreas.join(", ")} with work across retaining walls, pavers,
+                concrete, and full landscape renovations.
+              </p>
+            </article>
+            <ul className="about-approach-list">
+              <li>
+                <span>01</span>
+                <div>
+                  <h3>Direct communication</h3>
+                  <p>You work directly with Cesar from estimate through completion.</p>
+                </div>
+              </li>
+              <li>
+                <span>02</span>
+                <div>
+                  <h3>Structured execution</h3>
+                  <p>Prep, grading, drainage, and finish details are handled in the right order.</p>
+                </div>
+              </li>
+              <li>
+                <span>03</span>
+                <div>
+                  <h3>Clean final result</h3>
+                  <p>The goal is work that looks sharp, performs well, and holds up over time.</p>
+                </div>
+              </li>
+            </ul>
           </div>
         </section>
       </main>
