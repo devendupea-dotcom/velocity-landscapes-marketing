@@ -20,8 +20,6 @@ const benefits = [
   "Tacoma and Pierce County site consultations",
 ] as const;
 
-const reviews: Array<{ quote: string; byline: string }> = [];
-
 const includedItems = [
   {
     title: "Site Assessment",
@@ -97,16 +95,6 @@ export default function RetainingWallsLandingPage() {
               </a>
             </div>
 
-            {reviews.length ? (
-              <div className="lp-review-strip">
-                {reviews.map((review) => (
-                  <article className="card" key={review.quote}>
-                    <p className="review-quote">&quot;{review.quote}&quot;</p>
-                    <p className="review-byline">{review.byline}</p>
-                  </article>
-                ))}
-              </div>
-            ) : null}
           </div>
 
           <aside className="lp-form-wrap" id="quote-form">

@@ -49,22 +49,54 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroTitle: "Paver Patios & Driveways in Tacoma, Built for Decades.",
     heroDescription:
       "Velocity Landscapes designs and installs premium paver systems with structural base preparation, precise grading, and refined edge detailing across Tacoma and Pierce County.",
-    heroImage: "/images/velocity/placeholder-landscape.svg",
+    heroImage: "/images/projects/pavers-patios/SCR-20260227-bavd.jpeg",
+    projectGallery: [
+      {
+        src: "/images/projects/pavers-patios/SCR-20260227-bavd.jpeg",
+        alt: "Completed paver patio with fire feature in Tacoma WA",
+        caption: "Featured Patio Build",
+      },
+      {
+        src: "/images/projects/pavers-patios/SCR-20260227-bapn.jpeg",
+        alt: "Long paver patio and walkway installation in Tacoma WA",
+        caption: "Patio + Walkway",
+      },
+      {
+        src: "/images/projects/pavers-patios/SCR-20260225-lssb.jpeg",
+        alt: "Curved paver patio installation with landscape border in Tacoma WA",
+        caption: "Curved Patio Layout",
+      },
+      {
+        src: "/images/projects/pavers-patios/SCR-20260225-lszm.jpeg",
+        alt: "Large-format paver patio installation in Tacoma WA",
+        caption: "Large Patio Surface",
+      },
+      {
+        src: "/images/projects/pavers-patios/SCR-20260225-lsig.jpeg",
+        alt: "Completed paver patio with retaining and planting details in Tacoma WA",
+        caption: "Integrated Hardscape View",
+      },
+      {
+        src: "/images/projects/pavers-patios/SCR-20260225-lsed.jpeg",
+        alt: "Paver patio close-up view with clean edge detailing in Tacoma WA",
+        caption: "Detail View",
+      },
+    ],
     benefits: [
       {
-        title: "Architectural Layouts",
+        title: "Design That Fits Your Home",
         description:
-          "Pattern selection, border geometry, and color blends are planned around your home architecture and access flow.",
+          "We plan shape, pattern, and borders so your patio or driveway looks like it belongs with your home.",
       },
       {
-        title: "Drainage-Aware Installation",
+        title: "Built to Drain and Stay Level",
         description:
-          "We shape pitch and water movement intentionally so surfaces stay stable and usable through heavy Pacific Northwest rain.",
+          "We set the slope correctly so water drains away and your surface stays safer and more usable year-round.",
       },
       {
-        title: "High-Compression Base Build",
+        title: "Strong Base Under Every Paver",
         description:
-          "Every installation includes compacted aggregate layers that reduce shifting, rutting, and uneven settlement over time.",
+          "We build a strong compacted base so pavers stay level and resist dips, shifting, and edge failure.",
       },
     ],
     longCopy: [
@@ -174,22 +206,59 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroTitle: "Retaining Walls in Tacoma Designed for Structural Confidence.",
     heroDescription:
       "Velocity Landscapes installs retaining wall systems that stabilize slopes, protect hardscape investments, and elevate the visual structure of your property.",
-    heroImage: "/images/velocity/placeholder-landscape.svg",
+    heroImage: "/images/projects/retaining-walls/hero.avif",
+    projectGallery: [
+      {
+        src: "/images/projects/retaining-walls/hero.avif",
+        alt: "Retaining wall installation project view in Tacoma WA",
+        caption: "Feature View",
+      },
+      {
+        src: "/images/projects/retaining-walls/SCR-20260225-lsig.jpeg",
+        alt: "Completed retaining wall and patio installation in Tacoma WA",
+        caption: "Finished Wall + Patio",
+      },
+      {
+        src: "/images/projects/retaining-walls/SCR-20260226-rxni.png",
+        alt: "Curved retaining wall detail with stair transition in Tacoma WA",
+        caption: "Curved Wall Detail",
+      },
+      {
+        src: "/images/projects/retaining-walls/SCR-20260226-tlvr.jpeg",
+        alt: "Retaining wall and step geometry from side angle in Tacoma WA",
+        caption: "Side Angle",
+      },
+      {
+        src: "/images/projects/retaining-walls/SCR-20260221-owbv.png",
+        alt: "Retaining wall construction phase with grade and step framing in Tacoma WA",
+        caption: "Construction Phase",
+      },
+      {
+        src: "/images/projects/retaining-walls/SCR-20260221-owys.jpeg",
+        alt: "Retaining wall installation progress with site grading in Tacoma WA",
+        caption: "Installation Progress",
+      },
+      {
+        src: "/images/projects/retaining-walls/sand%20wall.jpg",
+        alt: "Retaining wall build in coastal sand conditions",
+        caption: "Sand Wall Build",
+      },
+    ],
     benefits: [
       {
-        title: "Code-Conscious Planning",
+        title: "Planned the Right Way Up Front",
         description:
-          "Wall height, surcharge conditions, and drainage strategy are evaluated up front so your project aligns with permit and engineering requirements.",
+          "We review wall height, grade pressure, and permit needs before work starts, so you avoid surprises later.",
       },
       {
-        title: "Drainage Built In",
+        title: "Drainage Behind the Wall",
         description:
-          "We install drainage controls behind wall systems to reduce hydrostatic pressure and protect long-term structural integrity.",
+          "We add drainage behind the wall to relieve pressure and help prevent future movement.",
       },
       {
-        title: "Clean Architectural Finish",
+        title: "Clean Finished Look",
         description:
-          "Straight lines, step transitions, and cap alignment are executed for a composed appearance from street and yard viewpoints.",
+          "You get clean lines, straight caps, and crisp step transitions that look finished from every angle.",
       },
     ],
     longCopy: [
@@ -234,27 +303,27 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     ],
     beforeAfter: [
       {
-        label: "Failing Edge to Reinforced Wall",
-        outcome: "Converted unstable grade edge into a reinforced, drainable wall section that protects adjacent pavement.",
+        label: "Construction Phase to Finished Installation",
+        outcome: "From early retaining wall build stage to a completed wall system with clean hardscape integration.",
         before: {
-          src: "/images/velocity/placeholder-landscape.svg",
-          alt: "Before image of uneven grade near driveway",
+          src: "/images/projects/retaining-walls/SCR-20260221-owbv.png",
+          alt: "Retaining wall project during early construction in Tacoma WA",
         },
         after: {
-          src: "/images/velocity/placeholder-landscape.svg",
-          alt: "After image of completed retaining wall in Tacoma",
+          src: "/images/projects/retaining-walls/SCR-20260225-lsig.jpeg",
+          alt: "Completed retaining wall and hardscape installation in Tacoma WA",
         },
       },
       {
-        label: "Circulation Zone Cleanup",
-        outcome: "Improved pedestrian movement and reduced pooling by aligning wall geometry with hardscape flow.",
+        label: "Retaining Wall Geometry Upgrade",
+        outcome: "Curved wall layout and cap alignment improved structure, transitions, and curb-side presentation.",
         before: {
-          src: "/images/velocity/placeholder-landscape.svg",
-          alt: "Before image of unstructured side yard with grade issues",
+          src: "/images/projects/retaining-walls/SCR-20260221-owbv.png",
+          alt: "Retaining wall area before final finish details in Tacoma WA",
         },
         after: {
-          src: "/images/velocity/placeholder-landscape.svg",
-          alt: "After image of structured retaining and paver transition",
+          src: "/images/projects/retaining-walls/SCR-20260226-rxni.png",
+          alt: "Finished curved retaining wall and stair transition in Tacoma WA",
         },
       },
     ],
@@ -302,19 +371,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroImage: "/images/velocity/placeholder-landscape.svg",
     benefits: [
       {
-        title: "Predictable Service Cadence",
+        title: "Consistent Service Schedule",
         description:
-          "Weekly and seasonal tasks are mapped in advance so you can manage property standards without operational uncertainty.",
+          "Service is scheduled and consistent, so your property stays clean and presentable without constant follow-up.",
       },
       {
-        title: "Professional Site Presence",
+        title: "Professional Crew Standards",
         description:
-          "Our crews maintain clean jobsite behavior and appearance aligned with tenant expectations and commercial standards.",
+          "Crews show up professional, work cleanly, and respect tenants, staff, and visitors.",
       },
       {
-        title: "Project Visibility",
+        title: "Clear Service Updates",
         description:
-          "Clear reporting and documented completion reduce back-and-forth for managers overseeing multiple locations.",
+          "You get clear updates on what was done and what needs attention next.",
       },
     ],
     longCopy: [
@@ -427,19 +496,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroImage: "/images/velocity/placeholder-landscape.svg",
     benefits: [
       {
-        title: "Reliable Weekly Scheduling",
+        title: "Dependable Weekly Visits",
         description:
-          "Your property is serviced on a consistent cadence so exterior quality does not slip between visits.",
+          "We show up on schedule so your yard stays maintained without gaps.",
       },
       {
-        title: "Clean Finish Standards",
+        title: "Clean, Detailed Finish",
         description:
-          "Edges, pathways, and planting zones are maintained with clear detail expectations each service cycle.",
+          "Every visit includes clean edging, tidy beds, and a polished finish you can see.",
       },
       {
-        title: "Seasonal Awareness",
+        title: "Seasonal Care That Makes Sense",
         description:
-          "Service priorities adapt to Tacoma growth patterns so the yard stays controlled year-round.",
+          "We adjust the weekly checklist by season so your landscape stays healthy year-round.",
       },
     ],
     longCopy: [
@@ -585,19 +654,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     ],
     benefits: [
       {
-        title: "Engineered Sub-Base",
+        title: "Strong Base Under the Turf",
         description:
-          "We prepare and compact the base for stability and water movement instead of laying turf over inconsistent ground.",
+          "We prepare and compact the base correctly so turf stays smooth and drains well.",
       },
       {
-        title: "Clean Edge Integration",
+        title: "Clean Edges and Transitions",
         description:
-          "Turf transitions are tied into hardscape and planting borders so the finish looks architectural, not temporary.",
+          "Edges are finished cleanly against patios, beds, and walkways for a natural finished look.",
       },
       {
-        title: "Year-Round Appearance",
+        title: "Green Look All Year",
         description:
-          "Synthetic lawn systems provide a consistent visual surface in Tacoma’s wet winters and dry summer periods.",
+          "Your lawn keeps a clean, green look through wet winters and dry summer months.",
       },
     ],
     longCopy: [
@@ -708,22 +777,34 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroTitle: "Sod Installation in Tacoma & Pierce County",
     heroDescription:
       "Owner-led sod projects backed by 10+ years in the trades, with experienced crew support when needed for larger installs across Tacoma and Pierce County.",
-    heroImage: "/images/landing/project-1-after-1.png",
+    heroImage: "/images/projects/Sod/sod-after1.jpeg",
+    projectGallery: [
+      {
+        src: "/images/projects/Sod/sod-before1.jpeg",
+        alt: "Sod installation site preparation before lawn install in Tacoma WA",
+        caption: "Before Install",
+      },
+      {
+        src: "/images/projects/Sod/sod-after1.jpeg",
+        alt: "Completed sod installation and finished lawn in Tacoma WA",
+        caption: "After Install",
+      },
+    ],
     benefits: [
       {
-        title: "Base Prep Before Sod",
+        title: "Soil Prep That Helps Sod Root",
         description:
-          "We do not roll sod over poor ground. We correct grade, improve soil profile, and prep the base for uniform root contact.",
+          "We prep and level the soil first so new sod roots faster and lasts longer.",
       },
       {
-        title: "Clean Grade Transitions",
+        title: "Clean Edges Around Hardscape",
         description:
-          "Lawn edges are aligned to hardscape and bed transitions so the finished yard looks intentional from every angle.",
+          "Edges are trimmed and aligned cleanly around patios, beds, and walkways.",
       },
       {
-        title: "Owner-Led Execution",
+        title: "Owner-Supervised Install",
         description:
-          "Each install is owner-supervised so prep quality, layout, and watering startup are handled without guesswork.",
+          "The owner oversees installation so quality stays consistent from prep to final walkthrough.",
       },
     ],
     includedItems: [
@@ -780,12 +861,12 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
         label: "Tacoma Lawn Transformation",
         outcome: "Upgraded from rough yard condition to a clean, fully installed lawn with stabilized finish grading.",
         before: {
-          src: "/images/landing/project-1-before-1.png",
-          alt: "Before sod installation showing rough yard condition in Tacoma",
+          src: "/images/projects/Sod/sod-before1.jpeg",
+          alt: "Before sod installation showing site prep condition in Tacoma WA",
         },
         after: {
-          src: "/images/landing/project-1-after-1.png",
-          alt: "After sod installation showing completed green lawn in Tacoma",
+          src: "/images/projects/Sod/sod-after1.jpeg",
+          alt: "After sod installation showing completed green lawn in Tacoma WA",
         },
       },
     ],
@@ -839,19 +920,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroImage: "/images/landing/project-1-after-1.png",
     benefits: [
       {
-        title: "Coverage by Zone",
+        title: "Right Water in the Right Areas",
         description:
-          "We map zone requirements based on sun, slope, and plant demand so each area gets the right volume of water.",
+          "We set zones based on sun and shade so each area gets the water it actually needs.",
       },
       {
-        title: "Repair + Upgrade Capability",
+        title: "Repairs and Upgrades in One Visit",
         description:
-          "From broken heads and valve issues to full controller replacement, we solve failures without patchwork guesswork.",
+          "We fix broken parts and upgrade old components so the system runs reliably.",
       },
       {
-        title: "Water-Efficient Settings",
+        title: "Water-Smart Settings",
         description:
-          "Systems are calibrated for performance and waste reduction so lawns and beds stay healthy without overwatering.",
+          "Settings are dialed in to keep plants healthy while reducing wasted water.",
       },
     ],
     includedItems: [
@@ -967,19 +1048,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroImage: "/images/landing/project-1-after-2.png",
     benefits: [
       {
-        title: "Site-Based Water Mapping",
+        title: "Find the Real Source of Water Problems",
         description:
-          "We identify where water enters, travels, and stalls before recommending correction paths.",
+          "We track where water starts, where it collects, and where it should go before recommending fixes.",
       },
       {
-        title: "Integrated Hardscape + Drainage",
+        title: "Drainage That Works With the Whole Yard",
         description:
-          "Drainage work is coordinated with retaining walls, pavers, and lawn grading so finished surfaces perform together.",
+          "Drainage is planned with retaining walls, pavers, and grading so everything works together.",
       },
       {
-        title: "Durability-Focused Install",
+        title: "Built for Tacoma Rain",
         description:
-          "We use practical, code-conscious construction methods designed for Tacoma rainfall and seasonal saturation cycles.",
+          "We install durable drainage solutions built for Tacoma rain and saturated soil conditions.",
       },
     ],
     includedItems: [
@@ -1092,22 +1173,49 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroTitle: "Concrete Driveways, Patios & Walkways in Tacoma",
     heroDescription:
       "Velocity Landscapes installs engineered concrete flatwork with disciplined base prep, control-joint planning, and finish detail for long-term performance.",
-    heroImage: "/images/landing/hero.avif",
+    heroImage: "/images/projects/concrete-driveway/SCR-20260226-ukhl.jpeg",
+    projectGallery: [
+      {
+        src: "/images/projects/concrete-driveway/SCR-20260226-ukhl.jpeg",
+        alt: "Completed concrete driveway installation in Tacoma WA",
+        caption: "Finished Driveway",
+      },
+      {
+        src: "/images/projects/concrete-driveway/SCR-20260226-ukiw.jpeg",
+        alt: "Completed concrete walkway and driveway transition in Tacoma WA",
+        caption: "Finished Walkway",
+      },
+      {
+        src: "/images/projects/concrete-driveway/SCR-20260226-ukbt.jpeg",
+        alt: "Concrete driveway demolition phase in Tacoma WA",
+        caption: "Demolition View 1",
+      },
+      {
+        src: "/images/projects/concrete-driveway/SCR-20260226-ujyi.jpeg",
+        alt: "Concrete removal and site prep phase in Tacoma WA",
+        caption: "Demolition View 2",
+      },
+      {
+        src: "/images/projects/concrete-driveway/SCR-20260226-ukfs.jpeg",
+        alt: "Driveway demolition and grading layout in Tacoma WA",
+        caption: "Demolition View 3",
+      },
+    ],
     benefits: [
       {
-        title: "Subgrade and Base Discipline",
+        title: "Strong Prep Under Every Slab",
         description:
-          "We prep below-grade structure correctly so slabs resist settlement, cracking, and edge failure.",
+          "We prep the base correctly so driveways and walkways stay stronger over time.",
       },
       {
-        title: "Drainage-Aware Layouts",
+        title: "Proper Slope and Water Runoff",
         description:
-          "Slope and runoff are designed into the pour plan to reduce standing water and premature wear.",
+          "We set proper slope so water drains off the slab instead of pooling.",
       },
       {
-        title: "Finish Quality Control",
+        title: "Clean Finish You Can See",
         description:
-          "Edges, joints, and transitions are executed for a clean architectural look and predictable longevity.",
+          "You get clean joints, straight edges, and a finished look that holds up.",
       },
     ],
     includedItems: [
@@ -1157,15 +1265,27 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     ],
     beforeAfter: [
       {
-        label: "Concrete and Grade Upgrade",
-        outcome: "Converted failing surface conditions into a clean, stable concrete-ready layout with improved edge control.",
+        label: "Driveway Replacement Progression",
+        outcome: "Removed cracked slab sections and rebuilt the driveway with clean finish and reinforced edges.",
         before: {
-          src: "/images/landing/project-1-before-2.png",
-          alt: "Before image showing rough grade and failing driveway edge in Tacoma",
+          src: "/images/projects/concrete-driveway/SCR-20260226-ukbt.jpeg",
+          alt: "Before concrete driveway demolition phase in Tacoma WA",
         },
         after: {
-          src: "/images/landing/project-1-after-2.png",
-          alt: "After image showing completed hardscape and driveway edge in Tacoma",
+          src: "/images/projects/concrete-driveway/SCR-20260226-ukhl.jpeg",
+          alt: "After completed concrete driveway installation in Tacoma WA",
+        },
+      },
+      {
+        label: "Walkway + Access Upgrade",
+        outcome: "Reworked access path and slab transitions for cleaner circulation and long-term durability.",
+        before: {
+          src: "/images/projects/concrete-driveway/SCR-20260226-ukfs.jpeg",
+          alt: "Before driveway and walkway demolition layout in Tacoma WA",
+        },
+        after: {
+          src: "/images/projects/concrete-driveway/SCR-20260226-ukiw.jpeg",
+          alt: "After concrete walkway and side access installation in Tacoma WA",
         },
       },
     ],
@@ -1216,22 +1336,49 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroTitle: "Full Landscape Renovations in Tacoma",
     heroDescription:
       "Owner-led renovations from concept through installation, delivering grading, hardscape, lawn systems, and utility coordination in one build path.",
-    heroImage: "/images/landing/project-1-after-1.png",
+    heroImage: "/images/projects/full-renovation/SCR-20260226-unuw.jpeg",
+    projectGallery: [
+      {
+        src: "/images/projects/full-renovation/SCR-20260226-unuw.jpeg",
+        alt: "Completed full landscape renovation with finished lawn in Tacoma WA",
+        caption: "Finished Lawn View",
+      },
+      {
+        src: "/images/projects/full-renovation/project-1-after-1.png",
+        alt: "Completed backyard renovation with patio cover and lawn in Tacoma WA",
+        caption: "Finished Backyard View",
+      },
+      {
+        src: "/images/projects/full-renovation/SCR-20260225-kaav.png",
+        alt: "Aerial view of full yard renovation site before final install in Tacoma WA",
+        caption: "Pre-Install Drone View",
+      },
+      {
+        src: "/images/projects/full-renovation/project-1-before-1.png",
+        alt: "Overgrown backyard condition before full landscape renovation in Tacoma WA",
+        caption: "Before View 1",
+      },
+      {
+        src: "/images/projects/full-renovation/project-1-before-2.png",
+        alt: "Rough yard condition before full landscape renovation in Tacoma WA",
+        caption: "Before View 2",
+      },
+    ],
     benefits: [
       {
-        title: "Single-Project Coordination",
+        title: "One Team, One Plan",
         description:
-          "We sequence structural work, surface installs, and systems together to avoid rework and delays.",
+          "One team plans and builds the whole project so phases stay organized and on schedule.",
       },
       {
-        title: "Performance-First Planning",
+        title: "Grade and Drainage Solved First",
         description:
-          "Drainage, grade transitions, and use flow are solved before finish materials are selected.",
+          "We solve grade and drainage first so finished materials perform better long-term.",
       },
       {
-        title: "Owner-Supervised Delivery",
+        title: "Owner-Led From Start to Finish",
         description:
-          "Direct oversight keeps decisions fast and installation quality consistent from start to finish.",
+          "Owner-led oversight keeps communication clear and quality consistent.",
       },
     ],
     includedItems: [
@@ -1281,15 +1428,27 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     ],
     beforeAfter: [
       {
-        label: "Tacoma Full-Yard Renovation",
-        outcome: "Reworked grade, hardscape, and lawn systems into a clean, high-function outdoor environment.",
+        label: "Yard Condition to Finished Lawn",
+        outcome: "Transformed an overgrown yard into a clean, usable outdoor space with completed lawn installation.",
         before: {
-          src: "/images/landing/project-1-before-1.png",
+          src: "/images/projects/full-renovation/project-1-before-1.png",
           alt: "Before image of overgrown Tacoma yard before full renovation",
         },
         after: {
-          src: "/images/landing/project-1-after-1.png",
+          src: "/images/projects/full-renovation/project-1-after-1.png",
           alt: "After image of completed Tacoma landscape renovation",
+        },
+      },
+      {
+        label: "Pre-Install Layout to Final Presentation",
+        outcome: "Upgraded bare layout conditions into a finished, homeowner-ready lawn environment.",
+        before: {
+          src: "/images/projects/full-renovation/SCR-20260225-kaav.png",
+          alt: "Before aerial site layout for Tacoma full landscape renovation",
+        },
+        after: {
+          src: "/images/projects/full-renovation/SCR-20260226-unuw.jpeg",
+          alt: "After completed full landscape renovation lawn in Tacoma WA",
         },
       },
     ],
@@ -1390,19 +1549,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     ],
     benefits: [
       {
-        title: "Schedule-Aligned Execution",
+        title: "Built to Match Construction Schedules",
         description:
-      "We coordinate installation phases with build milestones to keep closeout timelines on track.",
+          "We stay aligned with build milestones so landscape work does not delay closeout.",
       },
       {
-        title: "Scalable Crew Support",
+        title: "Right-Sized Crew Support",
         description:
-          "Owner-led oversight with additional experienced crews for larger neighborhood and site projects.",
+          "Owner-led oversight with extra crew support keeps larger jobs moving smoothly.",
       },
       {
-        title: "Standards-Driven Delivery",
+        title: "Consistent Quality Across Phases",
         description:
-          "Install quality, material consistency, and communication stay structured from mobilization to turnover.",
+          "Quality standards stay consistent across every phase from mobilization to turnover.",
       },
     ],
     includedItems: [
@@ -1526,19 +1685,19 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroImage: "/images/landing/project-1-after-1.png",
     benefits: [
       {
-        title: "Structured Cleanup Plan",
+        title: "Cleanup With a Clear Plan",
         description:
-          "We approach cleanup as site preparation with clear priorities, not random labor passes.",
+          "We start with a clear plan so cleanup work is efficient and high-impact.",
       },
       {
-        title: "Upgrade-Ready Outcomes",
+        title: "Ready for the Next Upgrade",
         description:
-          "Refresh work can be sequenced to support upcoming hardscape, lawn, or drainage projects.",
+          "Cleanup can be phased to support future hardscape, lawn, or drainage upgrades.",
       },
       {
-        title: "Owner-Led Quality Control",
+        title: "Owner-Checked Quality",
         description:
-          "Site conditions, communication, and finish standards stay supervised from estimate to walkthrough.",
+          "Owner oversight keeps quality and communication consistent from estimate to completion.",
       },
     ],
     includedItems: [

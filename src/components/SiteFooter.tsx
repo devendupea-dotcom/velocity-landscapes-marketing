@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Instagram as Ig } from "lucide-react";
 import { siteConfig } from "@/src/siteConfig";
 
 const serviceLinks = [
@@ -38,6 +39,17 @@ export function SiteFooter() {
           <a className="footer-phone" href={`tel:${siteConfig.phoneE164}`}>
             {siteConfig.phone}
           </a>
+          <div className="footer-social-row">
+            <a
+              href="https://www.instagram.com/velocitylandscapesllc/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Velocity Landscapes Instagram"
+              className="footer-social-link"
+            >
+              <Ig className="footer-social-icon" />
+            </a>
+          </div>
         </div>
 
         <div>

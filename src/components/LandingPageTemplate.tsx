@@ -60,25 +60,6 @@ export function LandingPageTemplate({ content }: Props) {
         </div>
       </section>
 
-      {content.reviewSnippets?.length ? (
-        <section className="section-pad lp-reviews">
-          <div className="container">
-            <div className="section-heading">
-              <p className="eyebrow">Recent client feedback</p>
-              <h2>Trusted across Tacoma and Pierce County</h2>
-            </div>
-            <div className="review-grid">
-              {content.reviewSnippets.map((review) => (
-                <article className="card" key={review.quote}>
-                  <p className="review-quote">&quot;{review.quote}&quot;</p>
-                  <p className="review-byline">{review.byline}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-      ) : null}
-
       <section className="lp-cta-repeat">
         <div className="container lp-cta-repeat-inner">
           <p>Need pricing clarity before you decide? We break down timeline and project details on your first call.</p>

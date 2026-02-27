@@ -35,14 +35,37 @@ export default function ProjectsPage() {
     <>
       <SiteHeader />
       <main>
-        <section className="section-pad service-hero">
-          <div className="container">
-            <p className="eyebrow">Portfolio</p>
-            <h1>Featured Tacoma projects shown with real before/after progression.</h1>
-            <p className="lede">
-              This page currently highlights your preferred yard transformation angle and a separate new-construction
-              before/after sequence.
-            </p>
+        <section className="section-pad service-hero projects-hero">
+          <div className="container projects-hero-shell">
+            <div className="projects-hero-copy">
+              <p className="eyebrow">Portfolio</p>
+              <h1>Featured Tacoma Projects</h1>
+              <p className="projects-hero-subhead">
+                Real before-and-after progressions from rough conditions to finished outdoor spaces.
+              </p>
+              <p className="lede">
+                This page currently highlights your preferred yard transformation angle and a separate new-construction
+                before/after sequence.
+              </p>
+            </div>
+            <aside className="projects-hero-preview">
+              <p className="projects-preview-eyebrow">Featured Preview</p>
+              <figure className="projects-preview-media">
+                <Image
+                  src="/images/landing/project-1-after-2.png"
+                  alt="Completed Tacoma yard renovation with clean lawn and graded outdoor layout"
+                  width={1200}
+                  height={900}
+                  priority
+                  sizes="(max-width: 1060px) 100vw, 36vw"
+                />
+                <span className="projects-preview-badge">After</span>
+              </figure>
+              <div className="projects-preview-pills">
+                <span>Before / During / After</span>
+                <span>Tacoma, WA</span>
+              </div>
+            </aside>
           </div>
         </section>
 

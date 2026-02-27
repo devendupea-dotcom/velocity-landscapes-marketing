@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
+import { ScrollSideIndicator } from "@/src/components/ScrollSideIndicator";
 import { defaultMetadata } from "@/src/seo";
 import { siteConfig } from "@/src/siteConfig";
 
@@ -49,6 +50,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
         />
+        <ScrollSideIndicator />
         {children}
       </body>
     </html>

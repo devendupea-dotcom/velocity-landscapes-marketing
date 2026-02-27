@@ -1,5 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
+import {
+  Building2,
+  CalendarDays,
+  Layers,
+  LayoutGrid,
+  MapPin,
+  Phone,
+  ShieldCheck,
+  UserCheck,
+  Wrench,
+  type LucideIcon,
+} from "lucide-react";
 import { QuickConsultationForm } from "@/src/components/QuickConsultationForm";
 import { SiteFooter } from "@/src/components/SiteFooter";
 import { SiteHeader } from "@/src/components/SiteHeader";
@@ -11,7 +23,7 @@ export const metadata = pageMetadata({
   description:
     "Owner-led landscape construction specializing in retaining walls, concrete driveways, and full outdoor renovations across Tacoma and Pierce County.",
   path: "/",
-  image: "/images/projects/turf-project-01/turf.jpeg",
+  image: "/images/hero-retaining-wall.jpg",
 });
 
 const signatureServices = [
@@ -57,19 +69,21 @@ const signatureServices = [
   },
 ] as const;
 
+const serviceCardIcons: LucideIcon[] = [Layers, LayoutGrid, Building2, Wrench];
+
 const featuredTransformation = {
   location: "Tacoma, WA",
-  before: "/images/projects/NEW-construction/newbefore1.jpeg",
-  after: "/images/projects/NEW-construction/newafter1.jpeg",
-  outcome: "See how we transform properties from rough ground to finished outdoor spaces.",
-  highlights: ["Engineered retaining wall", "Drainage correction", "New hardscape, turf, and grading"],
+  before: "/images/landing/project-1-before-2.png",
+  during: "/images/projects/full-renovation/project-2-during.jpeg",
+  after: "/images/landing/project-1-after-2.png",
+  outcome: "Full-yard progression showing before, during build, and finished result in one timeline view.",
 } as const;
 
-const heroTrustPoints = [
-  { icon: "▣", label: "Owner-Led Projects" },
-  { icon: "✓", label: "Licensed & Insured" },
-  { icon: "◉", label: "Serving Tacoma & Pierce County" },
-] as const;
+const heroTrustPoints: ReadonlyArray<{ icon: LucideIcon; label: string }> = [
+  { icon: UserCheck, label: "Owner-Led Projects" },
+  { icon: ShieldCheck, label: "Licensed & Insured" },
+  { icon: MapPin, label: "Serving Tacoma & Pierce County" },
+];
 
 const whyPoints = [
   {
@@ -120,59 +134,52 @@ export default function HomePage() {
     <>
       <SiteHeader />
 
-      <main>
+      <main className="home-main">
         <section className="home-hero home-hero-full">
           <div className="hero-media-layer" aria-hidden="true">
-            <video
-              className="hero-video"
-              autoPlay
-              loop
-              muted
-              playsInline
-              preload="metadata"
-              poster="/images/hero-poster.jpg"
-            >
-              <source media="(min-width: 761px)" src="/video/hero-video.webm" type="video/webm" />
-              <source media="(min-width: 761px)" src="/video/hero-video.mp4" type="video/mp4" />
-            </video>
-            <Image
-              src="/images/projects/turf-project-01/turf.jpeg"
-              alt=""
-              fill
-              priority
-              sizes="100vw"
-              className="hero-mobile-fallback"
-            />
-            <div className="hero-overlay" />
+            <picture className="hero-picture">
+              <source media="(max-width: 760px)" srcSet="/images/hero-retaining-wall-mobile.jpg" />
+              <img src="/images/hero-retaining-wall.jpg" alt="" className="hero-bg-image" loading="eager" fetchPriority="high" />
+            </picture>
+            <div className="hero-overlay-base" />
+            <div className="hero-overlay-left" />
+            <div className="hero-overlay-vignette" />
           </div>
-          <div className="container hero-full-content">
-            <div className="hero-copy-block">
-              <p className="eyebrow">Tacoma & Pierce County Landscape Construction</p>
-              <h1>Built to Last. Designed to Elevate.</h1>
-              <p className="lede">
-                Retaining walls, paver patios, concrete driveways, and full yard renovations built for long-term
-                performance.
-              </p>
+          <div className="hero-full-content">
+            <div className="hero-center-shell">
+              <div className="hero-copy-block">
+                <p className="eyebrow">Tacoma & Pierce County Landscape Construction</p>
+                <h1>
+                  <span className="hero-headline-line">Built to Last.</span>
+                  <span className="hero-headline-line">Designed to Elevate.</span>
+                </h1>
+                <p className="lede">
+                  Retaining walls, paver patios, concrete driveways, and full yard renovations built for long-term
+                  durability.
+                </p>
 
-              <div className="hero-actions">
-                <Link href="/contact" className="btn btn-primary hero-cta-primary">
-                  Schedule a Consultation
-                </Link>
-                <a href={`tel:${siteConfig.phoneE164}`} className="btn btn-ghost">
-                  Call {siteConfig.phone}
-                </a>
+                <div className="hero-actions">
+                  <Link href="/contact" className="btn btn-primary hero-cta-primary">
+                    <CalendarDays size={18} aria-hidden="true" />
+                    Schedule a Consultation
+                  </Link>
+                  <a href={`tel:${siteConfig.phoneE164}`} className="btn btn-ghost">
+                    <Phone size={17} aria-hidden="true" />
+                    Call {siteConfig.phone}
+                  </a>
+                </div>
+
+                <ul className="hero-trust-strip">
+                  {heroTrustPoints.map((item) => (
+                    <li key={item.label}>
+                      <span className="hero-trust-icon" aria-hidden="true">
+                        <item.icon size={14} strokeWidth={2} />
+                      </span>
+                      <span>{item.label}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
-
-              <ul className="hero-trust-strip">
-                {heroTrustPoints.map((item) => (
-                  <li key={item.label}>
-                    <span className="hero-trust-icon" aria-hidden="true">
-                      {item.icon}
-                    </span>
-                    <span>{item.label}</span>
-                  </li>
-                ))}
-              </ul>
             </div>
           </div>
         </section>
@@ -191,42 +198,43 @@ export default function HomePage() {
                   <p className="project-location">{featuredTransformation.location}</p>
                   <p>{featuredTransformation.outcome}</p>
                 </div>
-                <div className="proof-project-layout">
-                  <div className="before-after-images">
-                    <figure className="before-panel">
-                      <span className="proof-badge">Before</span>
-                      <Image
-                        src={featuredTransformation.before}
-                        alt="Before new construction landscape condition in Tacoma WA"
-                        width={1024}
-                        height={768}
-                        loading="lazy"
-                        sizes="(max-width: 960px) 100vw, 45vw"
-                      />
-                      <figcaption>Before</figcaption>
-                    </figure>
-                    <figure className="after-panel">
-                      <span className="proof-badge">After</span>
-                      <Image
-                        src={featuredTransformation.after}
-                        alt="After new construction landscape installation in Tacoma WA"
-                        width={1024}
-                        height={768}
-                        loading="lazy"
-                        sizes="(max-width: 960px) 100vw, 45vw"
-                      />
-                      <figcaption>After</figcaption>
-                    </figure>
-                  </div>
-
-                  <aside className="project-highlights">
-                    <p className="project-highlights-kicker">Project Highlights</p>
-                    <ul>
-                      {featuredTransformation.highlights.map((item) => (
-                        <li key={item}>{item}</li>
-                      ))}
-                    </ul>
-                  </aside>
+                <div className="before-after-images before-after-images-process">
+                  <figure className="before-panel">
+                    <span className="proof-badge">Before</span>
+                    <Image
+                      src={featuredTransformation.before}
+                      alt="Before full yard renovation with overgrown lawn condition in Tacoma WA"
+                      width={1024}
+                      height={768}
+                      loading="lazy"
+                      sizes="(max-width: 960px) 100vw, 30vw"
+                    />
+                    <figcaption>Before</figcaption>
+                  </figure>
+                  <figure className="during-panel">
+                    <span className="proof-badge">During</span>
+                    <Image
+                      src={featuredTransformation.during}
+                      alt="During full yard renovation showing active grading and site preparation in Tacoma WA"
+                      width={1024}
+                      height={768}
+                      loading="lazy"
+                      sizes="(max-width: 960px) 100vw, 30vw"
+                    />
+                    <figcaption>During</figcaption>
+                  </figure>
+                  <figure className="after-panel">
+                    <span className="proof-badge">After</span>
+                    <Image
+                      src={featuredTransformation.after}
+                      alt="After full yard renovation with finished lawn installation in Tacoma WA"
+                      width={1024}
+                      height={768}
+                      loading="lazy"
+                      sizes="(max-width: 960px) 100vw, 30vw"
+                    />
+                    <figcaption>After</figcaption>
+                  </figure>
                 </div>
               </article>
             </div>
@@ -247,26 +255,36 @@ export default function HomePage() {
             </div>
 
             <div className="signature-grid">
-              {signatureServices.map((service, index) => (
-                <article
-                  className={`card service-card signature-card ${index === 0 ? "service-card-featured" : ""}`}
-                  key={service.title}
-                >
-                  <span className={`service-icon service-icon-${index + 1}`} aria-hidden="true" />
-                  <h3 className="t-card-title">{service.title}</h3>
-                  <p>{service.description}</p>
-                  <ul className="signature-link-list">
-                    {service.links.map((item) => (
-                      <li key={`${item.href}-${item.label}`}>
-                        <Link href={item.href}>{item.label}</Link>
-                      </li>
-                    ))}
-                  </ul>
-                  <Link href={service.links[0].href} className="card-learn-more">
-                    Learn More <span aria-hidden="true">→</span>
-                  </Link>
-                </article>
-              ))}
+              {signatureServices.map((service, index) => {
+                const ServiceIcon = serviceCardIcons[index];
+
+                return (
+                  <article
+                    className={`card service-card signature-card ${index === 0 ? "service-card-featured" : ""}`}
+                    key={service.title}
+                  >
+                    <span className="service-icon-badge" aria-hidden="true">
+                      <ServiceIcon className="service-icon-svg" />
+                    </span>
+                    <h3 className="t-card-title">{service.title}</h3>
+                    <p className="signature-card-description">{service.description}</p>
+                    <ul className="signature-link-list">
+                      {service.links.map((item) => (
+                        <li key={`${item.href}-${item.label}`}>
+                          <span className="signature-link-marker" aria-hidden="true" />
+                          <Link href={item.href}>{item.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link href={service.links[0].href} className="card-learn-more">
+                      <span>Learn More</span>
+                      <span className="card-learn-more-arrow" aria-hidden="true">
+                        →
+                      </span>
+                    </Link>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -342,6 +360,17 @@ export default function HomePage() {
           </div>
         </section>
       </main>
+
+      <div className="mobile-hero-cta-bar" role="region" aria-label="Quick actions">
+        <a href={`tel:${siteConfig.phoneE164}`} className="mobile-hero-cta mobile-hero-cta-call">
+          <Phone size={16} aria-hidden="true" />
+          <span>Call</span>
+        </a>
+        <Link href="/contact" className="mobile-hero-cta mobile-hero-cta-schedule">
+          <CalendarDays size={16} aria-hidden="true" />
+          <span>Schedule</span>
+        </Link>
+      </div>
 
       <SiteFooter />
     </>

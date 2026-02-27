@@ -69,13 +69,15 @@ function getExtendedFaqs(content: ServicePageContent, serviceLabel: string): Faq
 
 export function ServicePageTemplate({ content }: Props) {
   const serviceLabel = getServiceLabel(content);
+  const isBuilderOrCommercial = ["commercial-landscaping-tacoma", "new-construction-landscape-tacoma"].includes(
+    content.slug
+  );
   const serviceAreas = Array.from(new Set([...siteConfig.serviceAreas, ...fallbackServiceAreas]));
   const heroImage = isProjectImage(content.heroImage) ? content.heroImage : null;
   const galleryItems = (content.projectGallery || []).filter((item) => isProjectImage(item.src));
   const beforeAfterItems = content.beforeAfter.filter(
     (item) => isProjectImage(item.before.src) && isProjectImage(item.after.src)
   );
-  const reviewSnippets = content.reviewSnippets || [];
   const faqs = getExtendedFaqs(content, serviceLabel);
   const relatedLinks =
     content.internalLinks?.length
@@ -193,13 +195,20 @@ export function ServicePageTemplate({ content }: Props) {
 
         <section className="section-pad section-alt">
           <div className="container">
-            <div className="section-heading">
-              <p className="eyebrow">Why homeowners and managers choose Velocity</p>
-              <h2>Built for Tacoma conditions and long-term results</h2>
+            <div className="section-heading left service-trust-heading">
+              <p className="eyebrow">{isBuilderOrCommercial ? "Why clients choose Velocity" : "Why homeowners choose Velocity"}</p>
+              <h2>Clear communication. Clean work. Results that last.</h2>
+              <p>We keep the process simple, show up when we say we will, and build work that holds up over time.</p>
             </div>
-            <div className="benefit-grid">
-              {content.benefits.map((benefit) => (
-                <article className="card" key={benefit.title}>
+            <div className="benefit-grid service-benefit-grid">
+              {content.benefits.map((benefit, index) => (
+                <article className="card service-benefit-card" key={benefit.title}>
+                  <p className="service-benefit-label">
+                    <span className="service-benefit-icon" aria-hidden="true">
+                      {index + 1}
+                    </span>
+                    What You Get
+                  </p>
                   <h3 className="t-card-title">{benefit.title}</h3>
                   <p>{benefit.description}</p>
                 </article>
@@ -328,25 +337,6 @@ export function ServicePageTemplate({ content }: Props) {
             )}
           </div>
         </section>
-
-        {reviewSnippets.length ? (
-          <section className="section-pad section-alt">
-            <div className="container">
-              <div className="section-heading">
-                <p className="eyebrow">Client Reviews</p>
-                <h2>Recent feedback from Tacoma-area projects</h2>
-              </div>
-              <div className="review-grid">
-                {reviewSnippets.map((review) => (
-                  <article className="card review-card" key={review.quote}>
-                    <p className="review-quote">&quot;{review.quote}&quot;</p>
-                    <p className="review-byline">{review.byline}</p>
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-        ) : null}
 
         <section className="section-pad">
           <div className="container">
