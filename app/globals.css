@@ -1277,55 +1277,158 @@ h3 + p {
 
 .about-story-hero {
   background:
-    radial-gradient(760px 340px at 7% 0%, rgba(31, 77, 60, 0.12), transparent 70%),
-    radial-gradient(640px 300px at 95% 6%, rgba(196, 154, 90, 0.14), transparent 72%);
+    radial-gradient(860px 380px at 6% 0%, rgba(31, 77, 60, 0.14), transparent 72%),
+    radial-gradient(820px 360px at 98% 10%, rgba(196, 154, 90, 0.16), transparent 74%);
 }
 
 .about-story-shell {
-  max-width: 980px;
   display: grid;
-  gap: 0.92rem;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(1.5rem, 3.6vw, 3rem);
+  align-items: start;
 }
 
-.about-story-shell h1 {
-  max-width: 16ch;
-  line-height: 1.08;
+.about-story-main {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.about-story-main h1 {
+  max-width: 13ch;
+  line-height: 1.06;
+  font-size: clamp(2.35rem, 5.2vw, 4.55rem);
+  letter-spacing: -0.024em;
 }
 
 .about-story-lede {
-  max-width: 56ch;
-  font-size: clamp(1.04rem, 1.5vw, 1.26rem);
-  line-height: 1.5;
+  max-width: 44ch;
+  font-size: clamp(1.03rem, 1.45vw, 1.24rem);
+  line-height: 1.53;
   color: rgba(20, 34, 29, 0.86);
 }
 
 .about-story-copy {
-  max-width: 70ch;
+  max-width: 62ch;
   display: grid;
-  gap: 0.88rem;
+  gap: 0.78rem;
+}
+
+.about-story-copy p {
+  font-size: clamp(1rem, 1.06vw, 1.12rem);
+  line-height: 1.56;
+}
+
+.about-story-copy p:first-child {
+  color: rgba(20, 34, 29, 0.9);
 }
 
 .about-story-points {
-  margin: 0.3rem 0 0;
+  margin: 0.38rem 0 0;
   padding: 0;
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.58rem;
 }
 
 .about-story-points li {
   border-radius: 999px;
-  border: 1px solid rgba(31, 77, 60, 0.18);
-  background: rgba(255, 255, 255, 0.76);
-  padding: 0.38rem 0.72rem;
-  font-size: 0.82rem;
+  border: 1px solid rgba(31, 77, 60, 0.2);
+  background: rgba(255, 255, 255, 0.78);
+  padding: 0.42rem 0.76rem;
+  font-size: 0.84rem;
   line-height: 1.34;
   color: rgba(20, 34, 29, 0.84);
 }
 
-.about-story-shell .section-actions {
-  margin-top: 0.7rem;
+.about-story-main .section-actions {
+  margin-top: 0.85rem;
+}
+
+.about-story-aside {
+  position: relative;
+  padding: clamp(1.1rem, 2.4vw, 1.8rem) clamp(1rem, 2.1vw, 1.5rem);
+  border-left: 2px solid rgba(31, 77, 60, 0.28);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.2)),
+    radial-gradient(500px 220px at 100% 0%, rgba(196, 154, 90, 0.2), transparent 74%);
+  border-radius: 0 18px 18px 0;
+}
+
+.about-aside-logo {
+  margin: 0 0 0.68rem;
+  width: fit-content;
+  border-radius: 14px;
+  border: 1px solid rgba(31, 77, 60, 0.14);
+  background: rgba(255, 255, 255, 0.8);
+  padding: 0.48rem 0.62rem;
+  box-shadow: 0 10px 20px rgba(15, 26, 22, 0.08);
+}
+
+.about-aside-logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 168px;
+}
+
+.about-aside-kicker {
+  margin: 0 0 0.46rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: rgba(31, 77, 60, 0.68);
+}
+
+.about-story-aside h2 {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.15vw, 1.95rem);
+  line-height: 1.13;
+  max-width: 18ch;
+}
+
+.about-aside-timeline {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.about-aside-timeline li {
+  display: grid;
+  gap: 0.24rem;
+  padding-bottom: 0.74rem;
+  border-bottom: 1px solid rgba(20, 34, 29, 0.12);
+}
+
+.about-aside-timeline li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.about-aside-timeline span {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: rgba(20, 34, 29, 0.7);
+}
+
+.about-aside-timeline p {
+  margin: 0;
+  color: rgba(20, 34, 29, 0.82);
+  line-height: 1.5;
+}
+
+.about-aside-service {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(20, 34, 29, 0.14);
+  font-size: 0.87rem;
+  letter-spacing: 0.015em;
+  color: rgba(20, 34, 29, 0.72);
 }
 
 .about-approach-grid {
@@ -2543,8 +2646,20 @@ h3 + p {
     grid-template-columns: 1fr;
   }
 
-  .about-story-shell h1 {
-    max-width: 18ch;
+  .about-story-shell {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .about-story-main h1 {
+    max-width: 14ch;
+  }
+
+  .about-story-aside {
+    border-left: 0;
+    border-top: 2px solid rgba(31, 77, 60, 0.28);
+    border-radius: 16px;
+    padding-top: 1rem;
   }
 
   .hero-center-shell {
@@ -2659,22 +2774,47 @@ h3 + p {
   }
 
   .about-story-shell {
-    gap: 0.8rem;
+    gap: 0.86rem;
   }
 
-  .about-story-shell h1 {
+  .about-story-main h1 {
     max-width: 100%;
+    font-size: clamp(2rem, 9.2vw, 3.06rem);
+    line-height: 1.06;
   }
 
   .about-story-lede {
-    font-size: 0.99rem;
-    line-height: 1.54;
+    font-size: 0.98rem;
+    line-height: 1.56;
+    max-width: 100%;
   }
 
   .about-story-points li {
     width: 100%;
     border-radius: 12px;
     padding: 0.5rem 0.62rem;
+  }
+
+  .about-story-copy p {
+    font-size: 1rem;
+    line-height: 1.58;
+  }
+
+  .about-story-aside {
+    padding: 0.96rem 0.86rem;
+    border-radius: 12px;
+  }
+
+  .about-aside-logo {
+    margin-bottom: 0.62rem;
+  }
+
+  .about-aside-logo img {
+    max-width: 150px;
+  }
+
+  .about-story-aside h2 {
+    max-width: 100%;
   }
 
   .home-hero-full {

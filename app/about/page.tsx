@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter } from "@/src/components/SiteFooter";
 import { SiteHeader } from "@/src/components/SiteHeader";
@@ -18,35 +19,60 @@ export default function AboutPage() {
       <main>
         <section className="section-pad about-story-hero">
           <div className="container about-story-shell">
-            <p className="eyebrow">About Velocity</p>
-            <h1>Cesar Velazquez leads every project with trade-level discipline.</h1>
-            <p className="about-story-lede">
-              After more than 10 years in union trade work, Cesar started Velocity Landscapes to deliver clean, reliable
-              landscape construction for Tacoma and Pierce County properties.
-            </p>
-            <div className="about-story-copy">
-              <p>
-                Velocity was built to keep quality high and communication direct. Cesar stays involved from consultation
-                through final walkthrough, so clients always know who is responsible for the work on site.
+            <article className="about-story-main">
+              <p className="eyebrow">About Velocity</p>
+              <h1>Cesar Velazquez leads every project with trade-level discipline.</h1>
+              <p className="about-story-lede">
+                After more than 10 years in union trade work, Cesar started Velocity Landscapes to deliver clean, reliable
+                landscape construction for Tacoma and Pierce County properties.
               </p>
-              <p>
-                The standard is simple: do clean work, build it right, and treat people the right way. For larger projects,
-                experienced crew support is brought in while execution stays owner-supervised.
-              </p>
-            </div>
-            <ul className="about-story-points">
-              <li>10+ years in union trade work</li>
-              <li>Owner-led construction from start to finish</li>
-              <li>Clean, durable workmanship with clear communication</li>
-            </ul>
-            <div className="section-actions">
-              <Link href="/projects" className="btn btn-ghost">
-                View Projects
-              </Link>
-              <Link href="/contact" className="btn btn-primary">
-                Schedule a Consultation
-              </Link>
-            </div>
+              <div className="about-story-copy">
+                <p>
+                  Velocity was built to keep quality high and communication direct. Cesar stays involved from consultation
+                  through final walkthrough, so clients always know who is responsible for the work on site.
+                </p>
+                <p>
+                  The standard is simple: do clean work, build it right, and treat people the right way. For larger
+                  projects, experienced crew support is brought in while execution stays owner-supervised.
+                </p>
+              </div>
+              <ul className="about-story-points">
+                <li>10+ years in union trade work</li>
+                <li>Owner-led construction from start to finish</li>
+                <li>Clean, durable workmanship with clear communication</li>
+              </ul>
+              <div className="section-actions">
+                <Link href="/projects" className="btn btn-ghost">
+                  View Projects
+                </Link>
+                <Link href="/contact" className="btn btn-primary">
+                  Schedule a Consultation
+                </Link>
+              </div>
+            </article>
+
+            <aside className="about-story-aside" aria-label="Cesar background">
+              <div className="about-aside-logo" aria-hidden="true">
+                <Image src="/brand/velocity/logo.png" alt="" width={168} height={70} />
+              </div>
+              <p className="about-aside-kicker">Cesar's Path</p>
+              <h2>From union field work to owner-led landscape construction.</h2>
+              <ul className="about-aside-timeline">
+                <li>
+                  <span>10+ Years</span>
+                  <p>Hands-on union trade foundation before launching Velocity Landscapes.</p>
+                </li>
+                <li>
+                  <span>Owner-Led</span>
+                  <p>Direct oversight from consultation through completion on every build.</p>
+                </li>
+                <li>
+                  <span>Clean Work</span>
+                  <p>Straight communication, clean execution, and results built to hold up.</p>
+                </li>
+              </ul>
+              <p className="about-aside-service">Serving {siteConfig.serviceAreas.join(", ")}.</p>
+            </aside>
           </div>
         </section>
 

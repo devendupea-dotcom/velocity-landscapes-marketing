@@ -13,7 +13,7 @@ export function pageMetadata({
   title,
   description,
   path,
-  image = "/icon-512.png",
+  image = "/images/hero-retaining-wall.jpg",
   noIndex = false,
 }: PageMetadataInput): Metadata {
   const canonicalPath = path.startsWith("/") ? path : `/${path}`;
@@ -69,7 +69,7 @@ export const defaultMetadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/icon-512.png",
+        url: "/images/hero-retaining-wall.jpg",
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} brand image`,
@@ -80,14 +80,14 @@ export const defaultMetadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.name,
     description: siteDescription,
-    images: ["/icon-512.png"],
+    images: ["/images/hero-retaining-wall.jpg"],
   },
   icons: {
     icon: [
+      { url: "/icon.png", type: "image/png" },
       { url: "/favicon.ico" },
-      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
-      { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
     ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    shortcut: ["/favicon.ico"],
+    apple: [{ url: "/icon.png", type: "image/png" }],
   },
 };
