@@ -1173,12 +1173,17 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
     heroTitle: "Concrete Driveways, Patios & Walkways in Tacoma",
     heroDescription:
       "Velocity Landscapes installs engineered concrete flatwork with disciplined base prep, control-joint planning, and finish detail for long-term performance.",
-    heroImage: "/images/projects/concrete-driveway/SCR-20260226-ukhl.jpeg",
+    heroImage: "/images/projects/concrete-driveway/drivewayafter.jpeg",
     projectGallery: [
       {
-        src: "/images/projects/concrete-driveway/SCR-20260226-ukhl.jpeg",
-        alt: "Completed concrete driveway installation in Tacoma WA",
-        caption: "Finished Driveway",
+        src: "/images/projects/concrete-driveway/drivewaybefore.jpeg",
+        alt: "Before concrete driveway replacement in Tacoma WA",
+        caption: "Before Driveway",
+      },
+      {
+        src: "/images/projects/concrete-driveway/drivewayafter.jpeg",
+        alt: "Completed concrete driveway replacement in Tacoma WA",
+        caption: "After Driveway",
       },
       {
         src: "/images/projects/concrete-driveway/SCR-20260226-ukiw.jpeg",
@@ -1191,13 +1196,13 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
         caption: "Demolition View 1",
       },
       {
-        src: "/images/projects/concrete-driveway/SCR-20260226-ujyi.jpeg",
-        alt: "Concrete removal and site prep phase in Tacoma WA",
+        src: "/images/projects/concrete-driveway/SCR-20260226-ukfs.jpeg",
+        alt: "Driveway demolition and base prep phase in Tacoma WA",
         caption: "Demolition View 2",
       },
       {
-        src: "/images/projects/concrete-driveway/SCR-20260226-ukfs.jpeg",
-        alt: "Driveway demolition and grading layout in Tacoma WA",
+        src: "/images/projects/concrete-driveway/SCR-20260226-ukbt.jpeg",
+        alt: "Concrete removal and grading layout in Tacoma WA",
         caption: "Demolition View 3",
       },
     ],
@@ -1268,12 +1273,12 @@ export const servicePages: Record<ServiceSlug, ServicePageContent> = {
         label: "Driveway Replacement Progression",
         outcome: "Removed cracked slab sections and rebuilt the driveway with clean finish and reinforced edges.",
         before: {
-          src: "/images/projects/concrete-driveway/SCR-20260226-ukbt.jpeg",
-          alt: "Before concrete driveway demolition phase in Tacoma WA",
+          src: "/images/projects/concrete-driveway/drivewaybefore.jpeg",
+          alt: "Before concrete driveway replacement in Tacoma WA",
         },
         after: {
-          src: "/images/projects/concrete-driveway/SCR-20260226-ukhl.jpeg",
-          alt: "After completed concrete driveway installation in Tacoma WA",
+          src: "/images/projects/concrete-driveway/drivewayafter.jpeg",
+          alt: "After completed concrete driveway replacement in Tacoma WA",
         },
       },
       {
